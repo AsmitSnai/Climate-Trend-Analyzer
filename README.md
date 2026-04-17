@@ -29,5 +29,4 @@ Governments and smart city planners struggle to differentiate between standard s
 * **Automated Anomaly Detection:** Flags extreme heatwaves or unnatural drops in temperature using Isolation Forests.
 
 ## 👨‍💻 Author
-**[Your Name]** - Data Science Student looking for Data Analyst / ML opportunities.
-[LinkedIn Profile Link] | [Live App Link]
+ASMIT SNAI - Data Science Student looking for Data Analyst / ML opportunities.
